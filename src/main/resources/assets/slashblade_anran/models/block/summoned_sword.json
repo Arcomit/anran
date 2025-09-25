@@ -1,0 +1,7 @@
+{
+  "loader": "forge:obj",
+  "model": "slashblade_anran:models/fx/summoned_sword.obj",
+  "textures": {
+  },
+  "flip_v": true
+}

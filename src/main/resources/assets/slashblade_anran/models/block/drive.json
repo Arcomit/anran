@@ -1,0 +1,8 @@
+{
+    "loader": "forge:obj",
+    "model": "slashblade_anran:models/fx/drive.obj",
+    "textures": {
+        "texture0": "slashblade_anran:block/test"
+    },
+    "flip_v": true
+}
